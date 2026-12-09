@@ -123,9 +123,9 @@ Support means the resource is a relevant piece of the control. It does not mean 
 
 ## CISA Zero Trust Maturity Model alignment
 
-[CISA Zero Trust Maturity Model Version 2.0](https://www.cisa.gov/sites/default/files/2023-04/zero_trust_maturity_model_v2_508.pdf) (April 2023) describes five pillars: Identity, Devices, Networks, Applications and Workloads, and Data. This table maps those pillars to what this repo deploys. Status is `implemented`, `partial`, or `not yet`. Those words are not the model's maturity stages. The stages in the document are Traditional, Initial, Advanced, and Optimal, and this lab does not claim one. Visibility and Analytics, Automation and Orchestration, and Governance are cross-cutting capabilities in the model. This table does not score them.
+[CISA Zero Trust Maturity Model Version 2.0](https://www.cisa.gov/sites/default/files/2023-04/zero_trust_maturity_model_v2_508.pdf) (April 2023) describes five pillars: Identity, Devices, Networks, Applications and Workloads, and Data. This table maps those pillars to what this repo configures. Status is `implemented`, `partial`, or `not yet`. Those words are not the model's maturity stages. The stages in the document are Traditional, Initial, Advanced, and Optimal, and this lab does not claim one. Visibility and Analytics, Automation and Orchestration, and Governance are cross-cutting capabilities in the model. This table does not score them.
 
-| Pillar | What this repo deploys | Status |
+| Pillar | What this repo configures | Status |
 | --- | --- | --- |
 | Identity | The Verified Access instance has no user-identity trust provider. The only trust provider is the Jamf device provider, counted under Devices. There is no identity store. IAM Identity Center is out of scope. | not yet |
 | Devices | One Jamf device trust provider is attached to the Verified Access instance (`trust_provider_type = device`, `device_trust_provider_type = jamf`, policy reference `device-trust`). No endpoint or access policy uses that signal to allow or deny access. | partial |
